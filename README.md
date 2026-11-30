@@ -31,7 +31,7 @@ Python (pandas), SQL (DuckDB), Google Colab, Looker Studio
 Google gets the largest budget but returns a smaller share of revenue. Testing a shift of some spend toward higher-ROAS platforms such as TikTok could improve overall return. This is based on simulated data, so the recommendation is illustrative.
 
 ## Dashboard
-![Dashboard](dashboard.png)
+![Dashboard](dashboard.png.png)
 
 ## Files
 - `campaign_analysis.ipynb`: data checks, metric calculations and SQL queries
